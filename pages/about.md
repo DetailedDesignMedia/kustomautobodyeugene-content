@@ -39,7 +39,7 @@ We won't send a car home that we wouldn't drive ourselves.
 
 - Honest answers , including when a job isn't worth doing
 
-4.9 *
+**Rated 4.9 out of 5 stars on Google.**
 
 ## Rated by Eugene drivers on Google.
 
