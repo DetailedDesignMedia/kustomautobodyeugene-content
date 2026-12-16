@@ -15,7 +15,7 @@ We're not tied to any insurance company, so we answer to you and fix your car ri
 
 - Factory (OEM) parts
 
-- Since 2003 on Wilson St
+- In Eugene since 2003
 
 ## Your shop, or your insurer's shop.
 
@@ -85,11 +85,11 @@ Read through the reviews and the same things keep coming up:
 
 Walk in any weekday, call to set up a time, or send a few photos to get started. We'll call you back to go over it.
 
-- 1 Go all the way around Photos of the front, the back and each side of the car, from a few steps back.
+- Call [(541) 636-3937](tel:+15416363937)
 
-- 2 Get close Two or three close-ups of the damage itself.
+- Walk in 1033-B Wilson St Eugene, OR 97402 [Get directions](https://www.google.com/maps/search/?api=1&query=Kustom+Auto+Body+1033+Wilson+St+Eugene+OR+97402)
 
-- 3 Add the VIN A photo of the VIN sticker inside the driver's door. We need it to write the estimate.
+- Hours Mon-Fri, 8 am-5 pm Sat-Sun, closed
 
 ## Questions drivers ask.
 

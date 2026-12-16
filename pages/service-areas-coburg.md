@@ -7,7 +7,7 @@ updated: 2026-12-14
 
 # Auto body repair for Coburg drivers.
 
-From Coburg, it's down I-5 and across Eugene to Wilson Street, where a family shop has been fixing cars since 2003.
+From Coburg, it's down I-5 and across Eugene to our shop on Wilson Street. We've been fixing Eugene-area cars since 2003.
 
 - 16 min from Coburg
 
