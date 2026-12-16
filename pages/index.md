@@ -81,6 +81,20 @@ Read through the reviews and the same things keep coming up:
 
 - Quick turnaround
 
+### What customers say
+
+- ***** We have been customers for 20 plus years. They are awesome to work with and have a friendly staff. When it comes to your coverage and out of pocket with your insurance company. They will fight for you. Make you feel like family. Great company! Kathy J. Google review
+
+- ***** These guys were awesome. They did a fantastic job on my car and the paint match came out great. The whole process was smooth, communication was solid, and they were super easy to work with. ... Really happy with how everything turned out. Shay S. Google review
+
+- ***** I had wrecked my truck and went to several other auto shops and they all turned down the work needed to repair the truck. My last stop was at Kustom Auto Body, and they took the challenge head on. ... it looked amazing and restored back to the condition before the wreck, if not better. Donovan M. Google review
+
+- ***** They were very clear about what was being worked on and done to my car while it was under their care-very friendly and professional staff. Also, I always knew what was going on communication-wise between them and the insurance company. My car looked brand new when I got it back. Bryce F. Google review
+
+- ***** Maddie is awesome and kept us informed during the process. ... We got our vehicle back today and it's good as new! We are very pleased! We highly recommend them. Lois N. Google review
+
+- ***** I have had two vehicles worked on by Kustom and both times I couldn't even tell my cars were ever damaged. They do fantastic work and now I won't take my cars anywhere else. 10/10 recommend! Chantia S. Google review
+
 ## Free estimates.
 
 Walk in any weekday, call to set up a time, or send a few photos to get started. We'll call you back to go over it.

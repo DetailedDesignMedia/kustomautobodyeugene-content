@@ -9,7 +9,7 @@ updated: 2026-12-14
 
 What we collect through this website, how we use it and the choices you have.
 
-Effective December 14, 2026
+Effective December 15, 2026
 
 ## Who we are
 
@@ -35,7 +35,7 @@ If you call, email or visit us, we keep the information you share so we can help
 
 Like most websites, our web host processes technical information when you visit, such as your IP address, browser type and the pages you request. This is used to deliver the site, keep it secure and protect it from abuse.
 
-We don't run analytics or tracking tools on this site.
+We use Google Analytics to count visits and see which pages people find useful, such as how many visitors tap our phone number, ask for directions or send an estimate request. Google Analytics sets cookies and collects information like the pages you view, how you reached the site, your general location (city level) and your device and browser. It doesn't give us your name or contact details. Google processes this information for us under its own privacy policy, and you can opt out with [Google's browser add-on](https://tools.google.com/dlpage/gaoptout) or by blocking cookies in your browser.
 
 We don't use advertising cookies, and we don't run tracking pixels from social media or ad networks on this site.
 
