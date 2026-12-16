@@ -23,7 +23,19 @@ We won't send a car home that we wouldn't drive ourselves.
 
 - 2011 The move to Wilson Street
 
+- 2012 Our TV commercial: "Get Kustom."
+
 - Today on Wilson Street 1033-B Wilson St, west Eugene
+
+From the archive
+
+### Our 2012 TV spot
+
+A year after the move to Wilson Street, Matt, Jenn and the kids made Kustom's TV commercial. The message hasn't changed: you have the right to choose who repairs your car.
+
+**Read the transcript**
+
+"Kustom Auto Body is Eugene's premier choice when it comes to collision repair. Quality repair after a collision is important in maintaining your vehicle's safety and value. Having your vehicle repaired by Kustom Auto Body ensures your car's repaired correctly and on time, with your best interest in mind. You have the right to choose who repairs your car, so choose Kustom Auto Body. Kustom Auto Body: the highest quality, the best service, the best value, and absolutely the best choice for collision repair in Eugene. Get Kustom."
 
 ## What you can count on.
 
